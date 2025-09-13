@@ -1,0 +1,1 @@
+mongosh "mongodb+srv://sathakathon.vjemwxe.mongodb.net/" --apiVersion 1 --username sahibulmigfar60_db_user --password migfar
